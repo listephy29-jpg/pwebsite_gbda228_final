@@ -27,53 +27,65 @@
       margin-bottom: 0px;
       margin-right: 10px;
     } 
-    /* right text formatting*/
-    h2 {
-      position: relative;
-      right: 160px;
-      text-align: right;
-      font-family: "Inter", sans-serif;
-      font-size: 18px;
-    }
+    
+    /*left container template*/
     
     .container-left {
-      position: relative;
+      position: absolute;
     }
     
     /*left text formatting*/
     .container-left h3 {
       position: relative;
       left: 400px;
-      top: 400px;
+      top: 450px;
       text-align: left;
       font-family: "Inter", sans-serif;
       font-size: 18px;
     }
     
-    .container p {
+    .container-left h4 {
       position: relative;
-      left: 775px;
+      left: 400px;
+      top: 450px;
       font-family: "Inter", sans-serif;
+      font-weight: 400;
       text-align: left;
+    }
+
+    .container-left img{
+      position: relative;
+      width: 300px;
+      left: 800px;
+      top: 200px;
+      
     }
     
     .container-right{
-      position: relative;
+      position: absolute;
     }
     
     .container-right img{
-      position: absolute;
+      position: relative;
       width: 375px;
-      right: 450px;
-      top: 0px;
+      left: 350px;
+      top: -250px;
     }
-    
+     /* right text formatting*/
+    .container-right h2 {
+      position: relative;
+      left: 640px;
+      text-align: right;
+      font-family: "Inter", sans-serif;
+      font-size: 18px;
+    }
     
     .container-right p {
       position: relative;
-      left: 775px;
+      left: 750px;
       font-family: "Inter", sans-serif;
       text-align: left;
+      width: 300px;
     }
 
    /* logo template */
@@ -124,28 +136,51 @@
     background-color: #DDD4EC;
     }
     
-    .w2econcert{
-      position: absolute;
-      width: 375px;
-      right: 450px;
-      top: 75px;
-    }
-    
     .wave-sticker{
       position: absolute;
       top: 360px;
       right: 80px;
       
     }
+    
+    .aespa-container {
+      position: absolute;
+    }
+    
+    .aespa-container img{
+      position: relative;
+      width: 375px;
+      left: 350px;
+      top: 600px;
+    }
+     /* right text formatting*/
+    .aespa-container h2 {
+      position: relative;
+      left: 580px;
+      top: 850px;
+      text-align: right;
+      font-family: "Inter", sans-serif;
+      font-size: 18px;
+    }
+    
+    .aespa-container p {
+      position: relative;
+      left: 785px;
+      top: 850px;
+      font-family: "Inter", sans-serif;
+      text-align: left;
+      width: 300px;
+    }
+    
 
 
   body{
       background-color: #F7F7EA;
     }
 
-  </style>
+    </style>
 
-  <body>
+<body>
 
 <div class="page">
   
@@ -164,7 +199,7 @@
   
   <div class="container-right">
   <h2><span class="highlight"> sept 7, 2023</span> - my first concert!</h2>
-  <p>It was the day after the first day of <br> school in grade 11 and I went to an <br> upcoming and rising indie korean <br> band called “wave to earth”</p>
+  <p>It was the day after the first day of school in grade 11 and I went to an upcoming and rising indie korean band called “wave to earth”</p>
   <img src="concert-page/concert-w2e.png" class="w2econcert" alt="collage of photos from indie korean rnb band, wave to earth, photo of the lighting from the concert, photo of a group of friends and sticker of a cutout of me hlding the album cover">
   </div>
   
@@ -172,9 +207,18 @@
   
   <div class="container-left">
   <h3><span class="highlight"> nov 6, 2024</span> - chase atlantic</h3>
-  
+  <h4>This concert was at The Theatre at <br> Great Canadian Casino Toronto  <br> located in Etobicoke. It was a far <br> journey to get there... They had very  <br> cool visuals that encapsulate their <br> band’s theming</h4>
+  <img src="concert-page/concert-ca.png" class="container-left" alt="chase atlantic concert photo captured of the band with neon pink and blie on brand visuals in the background">
   </div>
   
+  <div class="aespa-container">
+  <h2><span class="highlight">feb 13, 2026</span>- aespa</h2>
+  <p>This concert was at Scotiabank Arena located in Toronto. I knew about aespa’s songs but was not that into them but my friends asking me to go drove my curiosity further</p>
+  <img src="concert-page/concert-aespa.png" class="aespa-container" alt="description of image">
+  </div>
+  
+  
+
   
   </div>
   </body>
