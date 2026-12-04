@@ -28,7 +28,7 @@
       margin-right: 10px;
     } 
     
-    /*left container template*/
+    /*chase atlantic container*/
     
     .container-left {
       position: absolute;
@@ -38,7 +38,7 @@
     .container-left h3 {
       position: relative;
       left: 400px;
-      top: 450px;
+      top: 550px;
       text-align: left;
       font-family: "Inter", sans-serif;
       font-size: 18px;
@@ -47,7 +47,7 @@
     .container-left h4 {
       position: relative;
       left: 400px;
-      top: 450px;
+      top: 550px;
       font-family: "Inter", sans-serif;
       font-weight: 400;
       text-align: left;
@@ -57,10 +57,11 @@
       position: relative;
       width: 300px;
       left: 800px;
-      top: 200px;
+      top: 350px;
       
     }
     
+    /*wave to earth container*/
     .container-right{
       position: absolute;
     }
@@ -69,12 +70,13 @@
       position: relative;
       width: 375px;
       left: 350px;
-      top: -250px;
+      top: -120px;
     }
      /* right text formatting*/
     .container-right h2 {
       position: relative;
       left: 640px;
+      top: 100px;
       text-align: right;
       font-family: "Inter", sans-serif;
       font-size: 18px;
@@ -83,6 +85,7 @@
     .container-right p {
       position: relative;
       left: 750px;
+      top: 100px;
       font-family: "Inter", sans-serif;
       text-align: left;
       width: 300px;
@@ -105,8 +108,17 @@
 
     /* navigation bar layout*/
     #nav-bar {
-      /*position: fixed;*/
+      position: absolute;
       top: 150px;
+      z-index: 10;
+    
+    /*<!--
+Code copied from: [https://www.w3schools.com/css/css_z-index.asp]
+Author: Claude & W3Schools
+Name: Debugging my navigation bar not working with z-index
+Description: [Claude brought me to W3Schools "z-index" and taught me to bring the "layer" of the navigation bar to the top as the invisible boxes of my concert images was overlaying the navigatio bar as it previously worked but then didn't so I asked claude to help me debug it. ]
+Date retrieved: December 4th, 2026
+-->*/
       font-family: "Inter", sans-serif;
       text-align: left;
     }
@@ -138,8 +150,8 @@
     
     .wave-sticker{
       position: absolute;
-      top: 360px;
-      right: 80px;
+      top: 330px;
+      right: 100px;
       
     }
     
@@ -151,13 +163,13 @@
       position: relative;
       width: 375px;
       left: 350px;
-      top: 600px;
+      top: 725px;
     }
      /* right text formatting*/
     .aespa-container h2 {
       position: relative;
       left: 580px;
-      top: 850px;
+      top: 950px;
       text-align: right;
       font-family: "Inter", sans-serif;
       font-size: 18px;
@@ -166,7 +178,7 @@
     .aespa-container p {
       position: relative;
       left: 785px;
-      top: 850px;
+      top: 950px;
       font-family: "Inter", sans-serif;
       text-align: left;
       width: 300px;
@@ -176,7 +188,7 @@
       position: absolute;
       width: 150px;
       left: 950px;
-      top: 1250px;
+      top: 1200px;
     }
     
      .container-laufey {
@@ -233,6 +245,7 @@
   
   <div id="nav-bar">
   <ul>
+    <li><a href="index.html">home</a></li>
     <li><a href="concert.html">concerts</a></li>
     <li><a href="current-favs.html">current favourites</a></li>
     <li><a href="equipment.html">equipment</a></li>
