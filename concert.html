@@ -3,334 +3,331 @@
   <head>
     <meta charset="UTF-8">
     <title>Stephy's Personal Music Site - GBDA228 Final</title>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-  
-  <!-- insert stylistic choices later -->
-  <style>
-    
-  /* original page setup - 1200px */
-    .page{
-      position: relative;
-      margin: auto;
-      max-width: 1200px;
-      height: 2000px;
-    }
-    
-  /* title */
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <style>
+      /* original page setup - 1200px */
+      .page {
+        position: relative;
+        margin: auto;
+        max-width: 1200px;
+        height: 2000px;
+      }
+
+      /* title */
       h1 {
-      font-family: "Inter", sans-serif;
-      text-align: right;
-      padding: 30px;
-      padding-bottom: 0px;
-      margin-bottom: 0px;
-      margin-right: 10px;
-    } 
-    
-    /*chase atlantic container*/
-    
-    .container-left {
-      position: absolute;
-    }
-    
-    /*left text formatting*/
-    .container-left h3 {
-      position: relative;
-      left: 400px;
-      top: 550px;
-      text-align: left;
-      font-family: "Inter", sans-serif;
-      font-size: 18px;
-    }
-    
-    .container-left h4 {
-      position: relative;
-      left: 400px;
-      top: 550px;
-      font-family: "Inter", sans-serif;
-      font-weight: 400;
-      text-align: left;
-    }
+        font-family: "Inter", sans-serif;
+        text-align: right;
+        padding: 30px;
+        padding-bottom: 0px;
+        margin-bottom: 0px;
+        margin-right: 10px;
+      }
 
-    .container-left img{
-      position: relative;
-      width: 300px;
-      left: 800px;
-      top: 350px;
-      
-    }
-    
-    /*wave to earth container*/
-    .container-right{
-      position: absolute;
-    }
-    
-    .container-right img{
-      position: relative;
-      width: 375px;
-      left: 350px;
-      top: -120px;
-    }
-     /* right text formatting*/
-    .container-right h2 {
-      position: relative;
-      left: 640px;
-      top: 100px;
-      text-align: right;
-      font-family: "Inter", sans-serif;
-      font-size: 18px;
-    }
-    
-    .container-right p {
-      position: relative;
-      left: 750px;
-      top: 100px;
-      font-family: "Inter", sans-serif;
-      text-align: left;
-      width: 300px;
-    }
+      body {
+        background-color: #F7F7EA;
+      }
 
-   /* logo template */
-    .logo{
-      position: absolute;
-      top: 10px;
-      left: 30px;
-    }
-  
-  /*stephy music icon*/
-  .musicnote{
-    width: 45px;
-    position: absolute;
-    top: 25px;
-    right: 175px;
-  }
+      footer {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 18px;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        text-align: center;
+        color: black
+      }
 
-    /* navigation bar layout*/
-    #nav-bar {
-      position: absolute;
-      top: 150px;
-      z-index: 10;
-    
-    /*<!--
+      footer p {
+        top: 0;
+        bottom: 5px;
+        margin: 0;
+      }
+
+      footer a {
+        position: absolute;
+        right: 40px;
+        bottom: 15px;
+        color: black;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        color: #866EB1;
+      }
+
+      #gradient {
+        height: 30px;
+        background-color: #C5B5E8;
+        background-image: linear-gradient(to bottom right, white, #9D78BD);
+      }
+
+      /*chase atlantic container*/
+
+      .container-left {
+        position: absolute;
+      }
+
+      /*left text formatting*/
+      .container-left h3 {
+        position: relative;
+        left: 400px;
+        top: 550px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-size: 18px;
+      }
+
+      .container-left h4 {
+        position: relative;
+        left: 400px;
+        top: 550px;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        text-align: left;
+      }
+
+      .container-left img {
+        position: relative;
+        width: 300px;
+        left: 800px;
+        top: 350px;
+
+      }
+
+      /*wave to earth container*/
+      .container-right {
+        position: absolute;
+      }
+
+      .container-right img {
+        position: relative;
+        width: 375px;
+        left: 350px;
+        top: -120px;
+      }
+
+      /* right text formatting*/
+      .container-right h2 {
+        position: relative;
+        left: 640px;
+        top: 100px;
+        text-align: right;
+        font-family: "Inter", sans-serif;
+        font-size: 18px;
+      }
+
+      .container-right p {
+        position: relative;
+        left: 750px;
+        top: 100px;
+        font-family: "Inter", sans-serif;
+        text-align: left;
+        width: 300px;
+      }
+
+      /* logo template */
+      .logo {
+        position: absolute;
+        top: 10px;
+        left: 30px;
+      }
+
+      /*stephy music icon*/
+      .musicnote {
+        width: 45px;
+        position: absolute;
+        top: 25px;
+        right: 175px;
+      }
+
+      /* navigation bar layout*/
+      #nav-bar {
+        position: absolute;
+        top: 150px;
+        z-index: 10;
+
+        /*<!--
 Code copied from: [https://www.w3schools.com/css/css_z-index.asp]
 Author: Claude & W3Schools
 Name: Debugging my navigation bar not working with z-index
 Description: [Claude brought me to W3Schools "z-index" and taught me to bring the "layer" of the navigation bar to the top as the invisible boxes of my concert images was overlaying the navigatio bar as it previously worked but then didn't so I asked claude to help me debug it. ]
 Date retrieved: December 4th, 2026
 -->*/
-      font-family: "Inter", sans-serif;
-      text-align: left;
-    }
-    
-    #nav-bar li{
-      color: gray;
-      list-style: none;
-      width: 150px;
-      border-bottom: 2px solid gray;
-      padding: 8px;
-    }
-    
-    #nav-bar a{
-      text-decoration: none;
-      color: gray;
-    }
-    
-    #nav-bar li:hover a{
-      color: black;
-    }
-    
-    /*highlight span class*/
-    .highlight{
-    color: white;
-    border-radius: 5px;
-    padding: 8px 0px;
-    background-color: #DDD4EC;
-    }
-    
-    .wave-sticker{
-      position: absolute;
-      top: 330px;
-      right: 100px;
-      
-    }
-    
-    .aespa-container {
-      position: absolute;
-    }
-    
-    .aespa-container img{
-      position: relative;
-      width: 375px;
-      left: 350px;
-      top: 725px;
-    }
-     /* right text formatting*/
-    .aespa-container h2 {
-      position: relative;
-      left: 580px;
-      top: 950px;
-      text-align: right;
-      font-family: "Inter", sans-serif;
-      font-size: 18px;
-    }
-    
-    .aespa-container p {
-      position: relative;
-      left: 785px;
-      top: 950px;
-      font-family: "Inter", sans-serif;
-      text-align: left;
-      width: 300px;
-    }
-    
-    .sparkle{
-      position: absolute;
-      width: 150px;
-      left: 950px;
-      top: 1200px;
-    }
-    
-     .container-laufey {
-      position: absolute;
-    }
-    
-    /*left text formatting*/
-    .container-laufey h3 {
-      position: relative;
-      left: 400px;
-      top: 1400px;
-      text-align: left;
-      font-family: "Inter", sans-serif;
-      font-size: 18px;
-    }
+        font-family: "Inter", sans-serif;
+        text-align: left;
+      }
 
-    .container-laufey img{
-      position: relative;
-      width: 400px;
-      left: 750px;
-      top: 1150px;
-      
-    }
-      
-    .container-laufey h4 {
-      position: relative;
-      width: 300px;
-      left: 400px;
-      top: 1400px;
-      font-family: "Inter", sans-serif;
-      font-weight: 400;
-      text-align: left;
-    }
+      #nav-bar li {
+        color: gray;
+        list-style: none;
+        width: 150px;
+        border-bottom: 2px solid gray;
+        padding: 8px;
+      }
 
-  body{
-      background-color: #F7F7EA;
-    }
-    
-    footer{
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 18px;
-    font-family: "Inter", sans-serif;
-    font-weight: 600;
-    text-align: center;
-    color: black
-    }
-    
-    footer p{
-      top: 0;
-      bottom: 5px;
-      margin: 0;
-    }
-    
-    footer a{
-    position: absolute;
-    right: 40px;
-    bottom: 15px;
-    color: black; 
-    text-decoration: none;
-    }
-    
-    footer a:hover{
-    color: #866EB1; 
-    }
-    
-    #gradient{
-    height: 30px;
-    background-color: #C5B5E8;
-    background-image: linear-gradient(to bottom right, white, #9D78BD);
-    }
-    
-    .footer-logo {
-    position: absolute;
-    width: 50px;
-    left: 20px;
-    bottom: 10px;
-    }
-    
+      #nav-bar a {
+        text-decoration: none;
+        color: gray;
+      }
+
+      #nav-bar li:hover a {
+        color: black;
+      }
+
+      /*highlight span class*/
+      .highlight {
+        color: white;
+        border-radius: 5px;
+        padding: 8px 0px;
+        background-color: #DDD4EC;
+      }
+
+      .wave-sticker {
+        position: absolute;
+        top: 330px;
+        right: 100px;
+
+      }
+
+      .aespa-container {
+        position: absolute;
+      }
+
+      .aespa-container img {
+        position: relative;
+        width: 375px;
+        left: 350px;
+        top: 725px;
+      }
+
+      /* right text formatting*/
+      .aespa-container h2 {
+        position: relative;
+        left: 580px;
+        top: 950px;
+        text-align: right;
+        font-family: "Inter", sans-serif;
+        font-size: 18px;
+      }
+
+      .aespa-container p {
+        position: relative;
+        left: 785px;
+        top: 950px;
+        font-family: "Inter", sans-serif;
+        text-align: left;
+        width: 300px;
+      }
+
+      .sparkle {
+        position: absolute;
+        width: 150px;
+        left: 950px;
+        top: 1200px;
+      }
+
+      .container-laufey {
+        position: absolute;
+      }
+
+      /*left text formatting*/
+      .container-laufey h3 {
+        position: relative;
+        left: 400px;
+        top: 1400px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-size: 18px;
+      }
+
+      .container-laufey img {
+        position: relative;
+        width: 400px;
+        left: 750px;
+        top: 1150px;
+
+      }
+
+      .container-laufey h4 {
+        position: relative;
+        width: 300px;
+        left: 400px;
+        top: 1400px;
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        text-align: left;
+      }
+
+
+      .footer-logo {
+        position: absolute;
+        width: 50px;
+        left: 20px;
+        bottom: 10px;
+      }
     </style>
 
-<body>
+  <body>
 
-<div class="page">
-  
-  <a href="index.html"><img class="logo" src="main-page/logo.png"  alt="purple logo displaying s l with flower design"></a>
-  <img class="musicnote" src="main-page/music-note.png" alt="black note for music">
+    <div class="page">
 
- <h1>stephy's <br> concert gallery</h1>
-  
-  <div id="nav-bar">
-  <ul>
-    <li><a href="index.html">home</a></li>
-    <li><a href="concert.html">concerts</a></li>
-    <li><a href="current-favs.html">current favourites</a></li>
-    <li><a href="equipment.html">equipment</a></li>
-    </ul>
-  </div>
-  
-  <div class="container-right">
-  <h2><span class="highlight"> sept 7, 2023</span> - my first concert!</h2>
-  <p>It was the day after the first day of school in grade 11 and I went to an upcoming and rising indie korean band called “wave to earth”</p>
-  <img src="concert-page/concert-w2e.png" class="w2econcert" alt="collage of photos from indie korean rnb band, wave to earth, photo of the lighting from the concert, photo of a group of friends and sticker of a cutout of me hlding the album cover">
-  </div>
-  
-  <img src="concert-page/wave.png" class="wave-sticker" alt="apple emoji of a blue ocean wave">
-  
-  <div class="container-left">
-  <h3><span class="highlight"> nov 6, 2024</span> - chase atlantic</h3>
-  <h4>This concert was at The Theatre at <br> Great Canadian Casino Toronto  <br> located in Etobicoke. It was a far <br> journey to get there... They had very  <br> cool visuals that encapsulate their <br> band’s theming</h4>
-  <img src="concert-page/concert-ca.png" class="container-left" alt="chase atlantic concert photo captured of the band with neon pink and blie on brand visuals in the background">
-  </div>
-  
-  <div class="aespa-container">
-  <h2><span class="highlight">feb 13, 2026</span> - aespa</h2>
-  <p>This concert was at Scotiabank Arena located in Toronto. I knew about aespa’s songs but was not that into them but my friends asking me to go drove my curiosity further</p>
-  <img src="concert-page/concert-aespa.png" class="aespa-container" alt="description of image">
-  </div>
-  
-  <img src="concert-page/sparkle.png" class="sparkle" alt="description of image">
+      <a href="index.html"><img class="logo" src="main-page/logo.png" alt="purple logo displaying s l with flower design"></a>
+      <img class="musicnote" src="main-page/music-note.png" alt="black note for music">
 
-  <div class="container-laufey">
-  <h3><span class="highlight">october 19, 2026</span> - laufey</h3>   
-  <h4> This concert was at Scotiabank Arena located in Toronto. Her concert was very whimsical and absolutely magical as I had imagined it!</h4> 
-  <img src="concert-page/concert-laufey.png" class="container-laufey" alt="description of image">
-  </div>
-  
-  <footer id="gradient"> 
-  <p> I wish you a good day ahead! ツ</p>
-  <p><a href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p>
-  </footer>
+      <h1>stephy's <br> concert gallery</h1>
 
-  <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
-  
-  
-  
-  </div>
+      <div id="nav-bar">
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="concert.html">concerts</a></li>
+          <li><a href="current-favs.html">current favourites</a></li>
+          <li><a href="equipment.html">equipment</a></li>
+        </ul>
+      </div>
+
+      <div class="container-right">
+        <h2><span class="highlight"> sept 7, 2023</span> - my first concert!</h2>
+        <p>It was the day after the first day of school in grade 11 and I went to an upcoming and rising indie korean band called “wave to earth”</p>
+        <img src="concert-page/concert-w2e.png" class="w2econcert" alt="collage of photos from indie korean rnb band, wave to earth, photo of the lighting from the concert, photo of a group of friends and sticker of a cutout of me hlding the album cover">
+      </div>
+
+      <img src="concert-page/wave.png" class="wave-sticker" alt="apple emoji of a blue ocean wave">
+
+      <div class="container-left">
+        <h3><span class="highlight"> nov 6, 2024</span> - chase atlantic</h3>
+        <h4>This concert was at The Theatre at <br> Great Canadian Casino Toronto <br> located in Etobicoke. It was a far <br> journey to get there... They had very <br> cool visuals that encapsulate their <br> band’s theming</h4>
+        <img src="concert-page/concert-ca.png" class="container-left" alt="chase atlantic concert photo captured of the band with neon pink and blie on brand visuals in the background">
+      </div>
+
+      <div class="aespa-container">
+        <h2><span class="highlight">feb 13, 2026</span> - aespa</h2>
+        <p>This concert was at Scotiabank Arena located in Toronto. I knew about aespa’s songs but was not that into them but my friends asking me to go drove my curiosity further</p>
+        <img src="concert-page/concert-aespa.png" class="aespa-container" alt="description of image">
+      </div>
+
+      <img src="concert-page/sparkle.png" class="sparkle" alt="description of image">
+
+      <div class="container-laufey">
+        <h3><span class="highlight">october 19, 2026</span> - laufey</h3>
+        <h4> This concert was at Scotiabank Arena located in Toronto. Her concert was very whimsical and absolutely magical as I had imagined it!</h4>
+        <img src="concert-page/concert-laufey.png" class="container-laufey" alt="description of image">
+      </div>
+
+      <footer id="gradient">
+        <p> I wish you a good day ahead! ツ</p>
+        <p><a href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p>
+      </footer>
+
+      <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
+
+
+    </div>
   </body>
-
-    
   </head>
-  </html>
+</html>
