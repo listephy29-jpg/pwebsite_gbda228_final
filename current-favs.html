@@ -3,40 +3,40 @@
   <head>
     <meta charset="UTF-8">
     <title>Stephy's Personal Music Site - GBDA228 Final</title>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-  
-    
-<style>
-  
-      
-     *{ box-sizing: border-box; }
-  
-    .page{
-      position: relative;
-      margin: auto;
-      max-width: 1200px;
-      height: 1200px;
-    }
-  
-    /* title */
-    h1 {
-      font-family: "Inter", sans-serif;
-      text-align: right;
-      padding: 30px;
-      padding-bottom: 0px;
-      margin-bottom: 0px;
-      margin-right: 10px;
-      
-    }
-  
-    body {
-    background-color: #F7F7EA;
-  }
-  
-    footer {
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      .page {
+        position: relative;
+        margin: auto;
+        max-width: 1200px;
+        height: 1200px;
+      }
+
+      /* title */
+      h1 {
+        font-family: "Inter", sans-serif;
+        text-align: right;
+        padding: 30px;
+        padding-bottom: 0px;
+        margin-bottom: 0px;
+        margin-right: 10px;
+
+      }
+
+      body {
+        background-color: #F7F7EA;
+      }
+
+      footer {
         position: relative;
         bottom: 0;
         left: 0;
@@ -48,6 +48,12 @@
         color: black
       }
 
+      .footer-content {
+        position: relative;
+        max-width: 1200px;
+        margin: auto;
+      }
+
       footer p {
         top: 0;
         bottom: 5px;
@@ -55,9 +61,6 @@
       }
 
       footer a {
-        position: absolute;
-        right: 250px;
-        bottom: 20px;
         color: black;
         text-decoration: none;
       }
@@ -65,197 +68,203 @@
       footer a:hover {
         color: #866EB1;
       }
-    
-    #gradient{
-    background-color: #C5B5E8;
-    background-image: linear-gradient(to bottom right, white, #9D78BD);
-    }
-  
-  /* navigation bar layout*/
-    #nav-bar {
-      position: absolute;
-      top: 150px;
-      font-family: "Inter", sans-serif;
-      text-align: left;
-    }
-    
-    #nav-bar li{
-      color: gray;
-      list-style: none;
-      width: 150px;
-      border-bottom: 2px solid gray;
-      padding: 8px;
-    }
-    
-    #nav-bar a{
-      text-decoration: none;
-      color: gray;
-    }
-    
-    #nav-bar li:hover a{
-      color: black;
-    }
-  
-  /*grid system setup*/
-  
-  .container {
-    position: absolute;
-    top: 150px;
-    left: 290px;
-    display: grid;
-    grid-template-columns: 200px 200px 200px 200px;
-    grid-template-rows: 300px 300px 300px;
-    gap: 20px;
-  }
-  
-  /* <!--
+
+      #gradient {
+        background-color: #C5B5E8;
+        background-image: linear-gradient(to bottom right, white, #9D78BD);
+      }
+
+      .spotify-link {
+        position: absolute;
+        right: 40px;
+        bottom: -8px;
+      }
+
+      .footer-logo {
+        position: absolute;
+        width: 50px;
+        left: 20px;
+        bottom: -10px;
+      }
+
+      /* navigation bar layout*/
+      #nav-bar {
+        position: absolute;
+        top: 150px;
+        font-family: "Inter", sans-serif;
+        text-align: left;
+      }
+
+      #nav-bar li {
+        color: gray;
+        list-style: none;
+        width: 150px;
+        border-bottom: 2px solid gray;
+        padding: 8px;
+      }
+
+      #nav-bar a {
+        text-decoration: none;
+        color: gray;
+      }
+
+      #nav-bar li:hover a {
+        color: black;
+      }
+
+      /*grid system setup*/
+
+      .container {
+        position: absolute;
+        top: 150px;
+        left: 290px;
+        display: grid;
+        grid-template-columns: 200px 200px 200px 200px;
+        grid-template-rows: 300px 300px 300px;
+        gap: 20px;
+      }
+
+      /* <!--
 Code copied from: [https://www.w3schools.com/css/css_grid_item.asp]
 Author: [W3Schools]
 Name: [CSS Grid Irems]
 Description: [To form the grid system, I refered back to our exercise we did in class and understood further with the W3Schools lesson refresh. I added 4 values of 200px boxes to make 4 columns and 3 values of 300px boxes to be 3 rows. ]
 Date retrieved: [December 4th, 2026]
 -->*/
-  
-  .grid-item img{
-   width: 200px;
-  }
-  
-  .grid-item h2{
-    font-family: "Inter", sans-serif;
-    font-size: 17px;
-    text-align: center;
-  }
-  
-   .grid-item h3{
-    font-family: "Inter", sans-serif;
-    font-size: 15px;
-    color: gray;
-    font-weight: 450;
-    text-align: center;
-  }
-  
-  /* logo template */
-    .logo{
-      position: absolute;
-      top: 10px;
-      left: 30px;
-    }
-  
-  /*stephy music icon*/
-  .musicnote{
-    width: 45px;
-    position: absolute;
-    top: 25px;
-    right: 175px;
-  }
-  
-    .footer-logo {
-    position: absolute;
-    width: 50px;
-    left: 250px;
-    top: 1235px;
-  
-    }
-  
+
+      .grid-item img {
+        width: 200px;
+      }
+
+      .grid-item h2 {
+        font-family: "Inter", sans-serif;
+        font-size: 17px;
+        text-align: center;
+      }
+
+      .grid-item h3 {
+        font-family: "Inter", sans-serif;
+        font-size: 15px;
+        color: gray;
+        font-weight: 450;
+        text-align: center;
+      }
+
+      /* logo template */
+      .logo {
+        position: absolute;
+        top: 10px;
+        left: 30px;
+      }
+
+      /*stephy music icon*/
+      .musicnote {
+        width: 45px;
+        position: absolute;
+        top: 25px;
+        right: 175px;
+      }
     </style>
   </head>
 
 
-<body>
-<div class="page">
-  
-  <a href="index.html"><img class="logo" src="main-page/logo.png"  alt="purple logo displaying s l with flower design"></a>
-  <img class="musicnote" src="main-page/music-note.png" alt="black note for music">
+  <body>
+    <div class="page">
 
- <h1>stephy's <br>current favs</h1>
-  
-  <div id="nav-bar">
-  <ul>
-    <li><a href="index.html">home</a></li>
-    <li><a href="concert.html">concerts</a></li>
-    <li><a href="current-favs.html">current favourites</a></li>
-    <li><a href="equipment.html">equipment</a></li>
-    </ul>
-  </div>
+      <a href="index.html"><img class="logo" src="main-page/logo.png" alt="purple logo displaying s l with flower design"></a>
+      <img class="musicnote" src="main-page/music-note.png" alt="black note for music">
 
-  <div class="container">
-  
-    <div class="grid-item">
-    <img src="current-favs/or.png" alt="olivia rodrigo you seem pretty sad for a girl so in love album cover">
-    <h2>"purple"</h2>
-    <h3>Olivia Rodrigo</h3>
-    </div>
-  
-    <div class="grid-item">
-    <img src="current-favs/tm.png" alt="tate mcrae album cover">
-    <h2>"Siren Sounds(bonus)"</h2>
-    <h3>Tate McRae</h3>
-    </div>
-  
-    <div class="grid-item">
-    <img src="current-favs/ag.png" alt="ariana grande album cover">
-    <h2>"eternal sunshine"</h2>
-    <h3>Ariana Grande</h3>
-    </div>
-    
-     <div class="grid-item">
-    <img src="current-favs/tn.png" alt="the nbhd album cover">
-    <h2>"The Beach"</h2>
-    <h3>The Neighbourhood</h3>
-    </div>
-    
-    <div class="grid-item">
-    <img src="current-favs/dc.png" alt="daniel caesar album cover">
-    <h2>"Emily's Song"</h2>
-    <h3>Daniel Caesar</h3>
-    </div>
-  
-    <div class="grid-item">
-    <img src="current-favs/mt.png" alt="malcolm todd sweet boy album cover">
-    <h2>"Thailand"</h2>
-    <h3>Malcolm Todd</h3>
+      <h1>stephy's <br>current favs</h1>
+
+      <div id="nav-bar">
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="concert.html">concerts</a></li>
+          <li><a href="current-favs.html">current favourites</a></li>
+          <li><a href="equipment.html">equipment</a></li>
+        </ul>
+      </div>
+
+      <div class="container">
+
+        <div class="grid-item">
+          <img src="current-favs/or.png" alt="olivia rodrigo you seem pretty sad for a girl so in love album cover">
+          <h2>"purple"</h2>
+          <h3>Olivia Rodrigo</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/tm.png" alt="tate mcrae album cover">
+          <h2>"Siren Sounds(bonus)"</h2>
+          <h3>Tate McRae</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/ag.png" alt="ariana grande album cover">
+          <h2>"eternal sunshine"</h2>
+          <h3>Ariana Grande</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/tn.png" alt="the nbhd album cover">
+          <h2>"The Beach"</h2>
+          <h3>The Neighbourhood</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/dc.png" alt="daniel caesar album cover">
+          <h2>"Emily's Song"</h2>
+          <h3>Daniel Caesar</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/mt.png" alt="malcolm todd sweet boy album cover">
+          <h2>"Thailand"</h2>
+          <h3>Malcolm Todd</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/keshi.png" alt="keshi requiem album cover">
+          <h2>"Euphoria"</h2>
+          <h3>keshi</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/wb.png" alt="william black the shadow realm album cover">
+          <h2>"Unlove U"</h2>
+          <h3>William Black</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/w2e.png" alt="wave to earth light album cover">
+          <h2>"light"</h2>
+          <h3>wave to earth</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/ag2.png" alt="ariana grande petal album cover">
+          <h2>"hate that I made you love me"</h2>
+          <h3>Ariana Grande</h3>
+        </div>
+
+        <div class="grid-item">
+          <img src="current-favs/joji.png" alt="joji nectar album cover">
+          <h2>"Sanctuary"</h2>
+          <h3>Joji</h3>
+        </div>
+
+      </div>
+
     </div>
 
-    <div class="grid-item">
-    <img src="current-favs/keshi.png" alt="keshi requiem album cover">
-    <h2>"Euphoria"</h2>
-    <h3>keshi</h3>
-    </div>
+    <footer id="gradient">
+      <div class="footer-content">
+        <p> I wish you a good day ahead! ツ</p>
+        <p><a class="spotify-link" href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p>
+        <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
+      </div>
+    </footer>
 
-    <div class="grid-item">
-    <img src="current-favs/wb.png" alt="william black the shadow realm album cover">
-    <h2>"Unlove U"</h2>
-    <h3>William Black</h3>
-    </div>
+  </body>
 
-    <div class="grid-item">
-    <img src="current-favs/w2e.png" alt="wave to earth light album cover">
-    <h2>"light"</h2>
-    <h3>wave to earth</h3>
-    </div>
-
-    <div class="grid-item">
-    <img src="current-favs/ag2.png" alt="ariana grande petal album cover">
-    <h2>"hate that I made you love me"</h2>
-    <h3>Ariana Grande</h3>
-    </div>
-    
-    <div class="grid-item">
-    <img src="current-favs/joji.png" alt="joji nectar album cover">
-    <h2>"Sanctuary"</h2>
-    <h3>Joji</h3>
-    </div>
-
-  </div>
-
-</div>
-  
-   <footer id="gradient"> 
-  <p> I wish you a good day ahead! ツ
-  <p><a href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p></p> 
-  </footer>
-  
-  <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
-</body>
-  
 </html>

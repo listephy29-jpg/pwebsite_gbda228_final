@@ -47,6 +47,12 @@
         text-align: center;
         color: black
       }
+      
+      .footer-content{
+        position: relative;
+        max-width: 1200px;
+        margin: auto;
+      }
 
       footer p {
         top: 0;
@@ -55,9 +61,6 @@
       }
 
       footer a {
-        position: absolute;
-        right: 250px;
-        bottom: 20px;
         color: black;
         text-decoration: none;
       }
@@ -69,6 +72,19 @@
       #gradient {
         background-color: #C5B5E8;
         background-image: linear-gradient(to bottom right, white, #9D78BD);
+      }
+      
+      .spotify-link {
+      position: absolute;
+      right: 40px;
+      bottom: -8px;
+      }
+      
+      .footer-logo {
+        position: absolute;
+        width: 50px;
+        left: 20px;
+        bottom: -10px;
       }
 
       /*chase atlantic container*/
@@ -268,13 +284,6 @@ Date retrieved: December 4th, 2026
         text-align: left;
       }
 
-
-      .footer-logo {
-        position: absolute;
-        width: 50px;
-        left: 250px;
-        top: 2020px;
-      }
     </style>
 
   <body>
@@ -322,15 +331,17 @@ Date retrieved: December 4th, 2026
         <h4> This concert was at Scotiabank Arena located in Toronto. Her concert was very whimsical and absolutely magical as I had imagined it!</h4>
         <img src="concert-page/concert-laufey.png" class="container-laufey" alt="description of image">
       </div>
+      
 
     </div>
 
     <footer id="gradient">
+      <div class="footer-content">
       <p> I wish you a good day ahead! ツ</p>
-      <p><a href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p>
+      <p><a class="spotify-link" href="https://open.spotify.com/user/ds8vj1rowlrrm77handj044df?si=9270e0d823a045c9">link to my spotify! ꨄ︎ </a></p>
+      <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
+      </div>
     </footer>
-
-    <a href="index.html"><img src="main-page/logo.png" class="footer-logo" alt="stephy's custom purple music logo with flowers branding"></a>
 
   </body>
   </head>
